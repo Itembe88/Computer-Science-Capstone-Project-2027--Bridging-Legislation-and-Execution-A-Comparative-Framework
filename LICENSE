@@ -19,3 +19,23 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
+
+---
+
+Scope note
+
+The MIT Licence above covers the source code: index.html, assets/css/styles.css,
+assets/js/app.js, tools/build-csv.js and the standalone build.
+
+The normative gap matrix, the control catalogue, the maturity model and all
+associated analysis are the author's academic work submitted in partial
+fulfilment of the MSc at the University of Liverpool. They are not covered by
+the MIT grant. If you reuse the datasets in data/, cite the dissertation:
+
+  Tembe, I. O. (2026) Bridging Legislation and Execution: A Comparative
+  Framework for Harmonising Mozambican New Legal Cybersecurity Ecosystem with
+  Global Privacy Standards. MSc dissertation. University of Liverpool.
+
+The tool is a research prototype provided for research and guidance purposes
+and does not constitute legal advice.
+
