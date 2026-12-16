@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bridging Legislation and Execution — Mozambican Data Protection Compliance Prototype</title>
+<meta name="description" content="Interactive Design Science Research artefact: a severity-coded normative gap matrix and maturity-aligned implementation roadmap for Mozambican data protection compliance. MSc dissertation, University of Liverpool, Ivan Onofre Tembe.">
+<meta name="author" content="Ivan Onofre Tembe">
+<meta name="theme-color" content="#0F2A44">
+<meta name="color-scheme" content="light">
+<link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+
+<a class="skip" id="skipLink" href="#main">Skip to main content</a>
+
+<header class="topbar">
+  <div class="topbar-inner">
+    <a class="brand" href="#overview" aria-label="Bridging Legislation and Execution — home">
+      <span class="brand-badge" aria-hidden="true">BLE</span>
+      <span class="brand-text">Bridging Legislation and Execution
+        <em id="brandSub">Mozambique · Data protection</em>
+      </span>
+    </a>
+    <nav class="nav" aria-label="Primary">
+      <a href="#overview" id="navOverview" data-route="overview">Overview</a>
+      <a href="#matrix" id="navMatrix" data-route="matrix">Gap Matrix</a>
+      <a href="#roadmap" id="navRoadmap" data-route="roadmap">Roadmap</a>
+    </nav>
+    <div class="lang" id="langGroup" role="group" aria-label="Interface language">
+      <button type="button" data-lang="en" aria-pressed="true">EN</button>
+      <button type="button" data-lang="pt" aria-pressed="false">PT</button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <div class="wrap">
+    <div id="app"></div>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="frow">
+      <div id="footerMain"></div>
+      <div id="footerLinks"></div>
+    </div>
+    <div class="disclaimer" id="footerNote"></div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+<script src="assets/js/data.js"></script>
+<script src="assets/js/app.js"></script>
+</body>
+</html>
+

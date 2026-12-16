@@ -1,0 +1,13 @@
+﻿gap_id,severity,divergence_type,remediating_controls,first_tier_at_which_closed
+G-01,High,Procedural,C-03 / C-14 / C-20,Basic
+G-02,High,Institutional,C-18,Advanced
+G-03,High,Procedural,C-07 / C-20,Intermediate
+G-04,High,Procedural,C-15,Advanced
+G-05,Medium,Procedural,C-06,Intermediate
+G-06,Medium,Definitional,C-08 / C-13,Intermediate
+G-07,Medium,Procedural,C-01 / C-05 / C-12 / C-20,Basic
+G-08,Medium,Definitional,C-02 / C-09,Basic
+G-09,Medium,Categorical,C-04 / C-10,Basic
+G-10,High,Substantive,C-11 / C-16,Intermediate
+G-11,High,Substantive,C-17,Advanced
+G-12,Low,Procedural,C-19,Advanced
